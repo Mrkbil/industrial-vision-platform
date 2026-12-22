@@ -1,0 +1,29 @@
+seed: 42
+
+dataset:
+  root: data/processed
+  split_dir: data/splits
+  image_size: 224
+  num_classes: 6
+
+training:
+  batch_size: 16
+  epochs: 10
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  num_workers: 0
+  patience: 4
+  device: cpu
+
+model:
+  architecture: resnet18
+  pretrained: true
+  freeze_backbone_initially: true
+
+tracking:
+  experiment_name: neu-industrial-vision
+  tracking_uri: http://127.0.0.1:5000
+
+output:
+  checkpoint_dir: models/checkpoints
+  report_dir: reports

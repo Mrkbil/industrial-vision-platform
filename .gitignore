@@ -1,0 +1,32 @@
+# Python / Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Raw archives and large local data artifacts
+archive.zip
+data/raw/
+data/processed/
+
+# Model artifacts and experiment tracking
+models/checkpoints/
+models/exported/
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Environment & IDE
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store

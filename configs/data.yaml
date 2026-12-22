@@ -1,0 +1,33 @@
+seed: 42
+
+dataset:
+  name: NEU-DET
+  raw_dir: data/raw/NEU-DET
+  processed_dir: data/processed
+  split_dir: data/splits
+  report_path: reports/data_quality.json
+  expected_classes:
+    - crazing
+    - inclusion
+    - patches
+    - pitted_surface
+    - rolled-in_scale
+    - scratches
+
+splitting:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  duplicate_strategy: group  # "group" (keep duplicate groups in same split) or "drop"
+
+preprocessing:
+  image_size: 224
+  channels: 3
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+  augment_train: true
+
+dataloader:
+  batch_size: 16
+  num_workers: 0
+  pin_memory: false

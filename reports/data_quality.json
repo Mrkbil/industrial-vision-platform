@@ -1,0 +1,139 @@
+{
+  "generated_at_utc": "2026-12-21T21:28:25.110012+00:00",
+  "dataset_dir": "data/processed",
+  "status": "passed_with_warnings",
+  "summary": {
+    "total_images": 1800,
+    "valid_images": 1800,
+    "corrupted_image_count": 0,
+    "missing_file_count": 0,
+    "missing_label_count": 0,
+    "unregistered_file_count": 0,
+    "duplicate_image_count": 1,
+    "duplicate_file_count": 1,
+    "duplicate_group_count": 1,
+    "cross_class_duplicate_conflicts": 0
+  },
+  "images_per_class": {
+    "crazing": 300,
+    "inclusion": 300,
+    "patches": 300,
+    "pitted_surface": 300,
+    "rolled-in_scale": 300,
+    "scratches": 300
+  },
+  "image_dimensions": {
+    "distribution": {
+      "200x200": 1800
+    },
+    "min_width": 200,
+    "max_width": 200,
+    "min_height": 200,
+    "max_height": 200,
+    "color_modes": {
+      "RGB": 1800
+    },
+    "grayscale_stored_as_rgb_count": 1800
+  },
+  "duplicates": {
+    "exact_pixel_duplicate_groups": [
+      {
+        "pixel_sha256": "23b7c157de2265ecfefe56b7be6d7135d177c766acdd9758ea386ceae79b6de4",
+        "count": 2,
+        "labels": [
+          "patches"
+        ],
+        "cross_class_conflict": false,
+        "files": [
+          {
+            "processed_path": "patches/patches_101.jpg",
+            "label": "patches"
+          },
+          {
+            "processed_path": "patches/patches_105.jpg",
+            "label": "patches"
+          }
+        ]
+      }
+    ],
+    "exact_file_duplicate_groups": [
+      {
+        "sha256": "4d2de82731b86cdbc7a66f2a9bfb01074bb4cb65e47bccf06b66470d53857071",
+        "count": 2,
+        "files": [
+          {
+            "processed_path": "patches/patches_101.jpg",
+            "label": "patches"
+          },
+          {
+            "processed_path": "patches/patches_105.jpg",
+            "label": "patches"
+          }
+        ]
+      }
+    ]
+  },
+  "corrupted_images": [],
+  "missing_labels": [],
+  "missing_files_on_disk": [],
+  "unregistered_files": [],
+  "split_distribution": {
+    "available": true,
+    "split_dir": "/home/mrkbil/projects/industrial-vision-platform/data/splits",
+    "total_images_in_splits": 1800,
+    "counts": {
+      "train": 1260,
+      "val": 270,
+      "test": 270
+    },
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "class_distribution": {
+      "train": {
+        "crazing": 210,
+        "inclusion": 210,
+        "patches": 210,
+        "pitted_surface": 210,
+        "rolled-in_scale": 210,
+        "scratches": 210
+      },
+      "val": {
+        "crazing": 45,
+        "inclusion": 45,
+        "patches": 45,
+        "pitted_surface": 45,
+        "rolled-in_scale": 45,
+        "scratches": 45
+      },
+      "test": {
+        "crazing": 45,
+        "inclusion": 45,
+        "patches": 45,
+        "pitted_surface": 45,
+        "rolled-in_scale": 45,
+        "scratches": 45
+      }
+    },
+    "leakage_checks": {
+      "passed": true,
+      "path_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "image_id_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "pixel_hash_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    }
+  }
+}

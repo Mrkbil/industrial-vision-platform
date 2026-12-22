@@ -1,0 +1,10 @@
+[project]
+name = "industrial-vision-platform"
+version = "0.1.0"
+description = "CPU-first Industrial Vision Intelligence Platform for NEU steel surface defect classification."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"

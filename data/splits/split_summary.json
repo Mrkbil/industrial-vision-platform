@@ -1,0 +1,92 @@
+{
+  "created_at_utc": "2026-12-21T21:28:27.559933+00:00",
+  "input_dir": "data/processed",
+  "output_dir": "data/splits",
+  "seed": 42,
+  "requested_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "duplicate_strategy": "group",
+  "skipped_corrupt_count": 0,
+  "skipped_corrupt_files": [],
+  "duplicate_group_placements": [
+    {
+      "pixel_sha256": "23b7c157de2265ecfefe56b7be6d7135d177c766acdd9758ea386ceae79b6de4",
+      "label": "patches",
+      "assigned_split": "train",
+      "files": [
+        "patches/patches_101.jpg",
+        "patches/patches_105.jpg"
+      ]
+    }
+  ],
+  "dropped_duplicate_count": 0,
+  "dropped_duplicates": [],
+  "distribution": {
+    "available": true,
+    "split_dir": "/home/mrkbil/projects/industrial-vision-platform/data/splits",
+    "total_images_in_splits": 1800,
+    "counts": {
+      "train": 1260,
+      "val": 270,
+      "test": 270
+    },
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "class_distribution": {
+      "train": {
+        "crazing": 210,
+        "inclusion": 210,
+        "patches": 210,
+        "pitted_surface": 210,
+        "rolled-in_scale": 210,
+        "scratches": 210
+      },
+      "val": {
+        "crazing": 45,
+        "inclusion": 45,
+        "patches": 45,
+        "pitted_surface": 45,
+        "rolled-in_scale": 45,
+        "scratches": 45
+      },
+      "test": {
+        "crazing": 45,
+        "inclusion": 45,
+        "patches": 45,
+        "pitted_surface": 45,
+        "rolled-in_scale": 45,
+        "scratches": 45
+      }
+    },
+    "leakage_checks": {
+      "passed": true,
+      "path_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "image_id_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "pixel_hash_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    }
+  },
+  "artifact_sha256": {
+    "train.csv": "491f846e93b3331802bcae1183cd146c37a6581b00a0b2ddfc2859ca0c95d266",
+    "val.csv": "1e0130888f4b9e9f3175db7bc892dbff0fd124e8d113e8a6f3314bb6c4fe70fd",
+    "test.csv": "50c6ca42c26ae17cafc20c1e427c74a7766d65c910ce4256e6fec0c41dd117c1",
+    "all_splits.csv": "bccc92ec92d5dd2a7155bca0339fa901181134b4d31baf22b1f093e3844fb79e"
+  }
+}
